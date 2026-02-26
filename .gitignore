@@ -1,0 +1,6 @@
+/.venv
+/client_smoke.err.log
+/client_smoke.out.log
+/service_smoke.err.log
+/service_smoke.out.log
+/__pycache__
